@@ -1,0 +1,57 @@
+<div id="$idprefix$TOC" role="doc-toc">
+  <h2 id="$idprefix$toc-title">$toc-title$</h2>
+  $table-of-contents$
+
+  <!-- Metadata section -->
+  $if(authors-ipa)$
+  <div class="toc-metadata-section">
+    <h3 class="toc-metadata-title">Authors</h3>
+    <ul class="toc-metadata-list">
+      $for(authors-ipa)$
+      <li>$authors-ipa$</li>
+      $endfor$
+    </ul>
+  </div>
+  $endif$
+
+  $if(contributors)$
+  <div class="toc-metadata-section">
+    <h3 class="toc-metadata-title">Contributors</h3>
+    <ul class="toc-metadata-list">
+      $for(contributors)$
+      <li>$contributors$</li>
+      $endfor$
+    </ul>
+  </div>
+  $endif$
+
+  $if(git-dates.modified)$
+  <div class="toc-metadata-section">
+    <h3 class="toc-metadata-title">Last Modified</h3>
+    <p class="toc-metadata-text">$git-dates.modified$</p>
+  </div>
+  $endif$
+
+  $if(license)$
+  <div class="toc-metadata-section">
+    <h3 class="toc-metadata-title">License</h3>
+    <p class="toc-metadata-text">
+      $if(license.url)$
+      <a href="$license.url$" target="_blank">$license.text$</a>
+      $else$
+      $license.text$
+      $endif$
+    </p>
+  </div>
+  $endif$
+
+  <!-- Action links -->
+  <div class="toc-actions">
+    <a href="https://github.com/kellymontano/diario-viaje-kelly-colombia/edit/main/$source-file$" class="toc-action-link" target="_blank">
+      <i class="bi bi-github"></i> Edit this page
+    </a>
+    <a href="https://github.com/kellymontano/diario-viaje-kelly-colombia/issues/new" class="toc-action-link" target="_blank">
+      Report an issue
+    </a>
+  </div>
+</div>

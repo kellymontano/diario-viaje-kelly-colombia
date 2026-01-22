@@ -1,0 +1,103 @@
+<script>
+// Agregar metadatos al TOC después de que la página cargue
+document.addEventListener('DOMContentLoaded', function() {
+  const toc = document.getElementById('TOC');
+  if (!toc) {
+    console.warn('TOC element not found');
+    return;
+  }
+
+  console.log('TOC found:', toc);
+  console.log('quartoPageData:', window.quartoPageData);
+
+  // Extraer metadatos del meta tags
+  const authorsMetaTags = Array.from(document.querySelectorAll('meta[name="author"]')).map(m => m.content);
+  const descriptionMeta = document.querySelector('meta[name="description"]');
+
+  // Intentar obtener datos del frontmatter desde los meta tags personalizados
+  const quartoMeta = document.querySelector('script.quarto-html-after-body-metadata');
+
+  // Función auxiliar para crear secciones
+  function createSection(title, items) {
+    if (!items || (Array.isArray(items) && items.length === 0)) return null;
+
+    const section = document.createElement('div');
+    section.className = 'toc-metadata-section';
+
+    const titleEl = document.createElement('h3');
+    titleEl.className = 'toc-metadata-title';
+    titleEl.textContent = title;
+    section.appendChild(titleEl);
+
+    if (Array.isArray(items)) {
+      const list = document.createElement('ul');
+      list.className = 'toc-metadata-list';
+      items.forEach(item => {
+        const li = document.createElement('li');
+        li.textContent = item;
+        list.appendChild(li);
+      });
+      section.appendChild(list);
+    } else {
+      const p = document.createElement('p');
+      p.className = 'toc-metadata-text';
+      if (typeof items === 'object' && items.html) {
+        p.innerHTML = items.html;
+      } else {
+        p.textContent = items;
+      }
+      section.appendChild(p);
+    }
+
+    return section;
+  }
+
+  // Intentar obtener metadatos de los data attributes o variables globales
+  const pageData = window.quartoPageData || {};
+
+  // Agregar metadatos si existen
+  const authorsSection = createSection('Authors', pageData.authors || authorsMetaTags);
+  if (authorsSection) toc.appendChild(authorsSection);
+
+  if (pageData.contributors && pageData.contributors.length > 0) {
+    const contribSection = createSection('Contributors', pageData.contributors);
+    if (contribSection) toc.appendChild(contribSection);
+  }
+
+  if (pageData.lastModified) {
+    const modifiedSection = createSection('Last Modified', pageData.lastModified);
+    if (modifiedSection) toc.appendChild(modifiedSection);
+  }
+
+  if (pageData.license) {
+    const licenseHtml = pageData.license.url
+      ? `<a href="${pageData.license.url}" target="_blank">${pageData.license.text}</a>`
+      : pageData.license.text;
+    const licenseSection = createSection('License', { html: licenseHtml });
+    if (licenseSection) toc.appendChild(licenseSection);
+  }
+
+  // Agregar action links
+  const actions = document.createElement('div');
+  actions.className = 'toc-actions';
+
+  // Obtener el path del archivo actual
+  const currentPath = window.location.pathname.replace('/_site/', '').replace('.html', '.qmd');
+
+  const editLink = document.createElement('a');
+  editLink.href = `https://github.com/kellymontano/diario-viaje-kelly-colombia/edit/main${currentPath}`;
+  editLink.className = 'toc-action-link';
+  editLink.target = '_blank';
+  editLink.innerHTML = '<i class="bi bi-github"></i> Edit this page';
+  actions.appendChild(editLink);
+
+  const issueLink = document.createElement('a');
+  issueLink.href = 'https://github.com/kellymontano/diario-viaje-kelly-colombia/issues/new';
+  issueLink.className = 'toc-action-link';
+  issueLink.target = '_blank';
+  issueLink.textContent = 'Report an issue';
+  actions.appendChild(issueLink);
+
+  toc.appendChild(actions);
+});
+</script>

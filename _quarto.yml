@@ -6,11 +6,14 @@ project:
     - "*.md"
     - "!page-template.qmd"
     - "!CLAUDE.md"
+    - "!docs/**"
 
 website:
-  title: "Diario de viaje de Kelly: Colombia"
+  title: "Diario de viaje de Kelly"
   bread-crumbs: true
   back-to-top-navigation: true
+  repo-url: https://github.com/kellymontano/diario-viaje-kelly-colombia
+  repo-actions: [edit, issue]
   page-footer:
     background: light
   search:
@@ -20,7 +23,7 @@ website:
     limit: 20
   page-navigation: true
   navbar:
-    title: "Diario de viaje de Kelly: Colombia"
+    title: "Diario de viaje de Kelly"
     background: white
     collapse: true
     collapse-below: lg
@@ -31,39 +34,45 @@ website:
     right:
       - text: "Inicio"
         href: ./index.qmd
+      - text: "Sobre mi ciudad"
+        href: ./lima.qmd
       - text: "Ciudades"
         menu:
           - text: "Bogotá"
-            href: ./bogota/index.qmd
+            href: ./bogota/recomendacion-david.qmd
           - text: "Cali"
-            href: ./cali/index.qmd
+            href: ./cali/recomendaciones-equipo.qmd
           - text: "Medellín"
-            href: ./medellin/index.qmd
+            href: ./medellin/recomendaciones-equipo.qmd
   sidebar:
     style: floating
     collapse-level: 1
     align: left
     contents:
-      - text: "Sobre Kelly y Lima"
+      - text: "Inicio"
         href: ./index.qmd
+      - text: "Sobre mi ciudad"
+        href: ./lima.qmd
       - section: "Bogotá"
         contents:
-          - text: "Recomendaciones de Bogotá"
-            href: ./bogota/index.qmd
+          - text: "Bogotá: Una ciudad para vivir"
+            href: ./bogota/recomendacion-david.qmd
       - section: "Cali"
         contents:
-          - text: "Recomendaciones de Cali"
-            href: ./cali/index.qmd
+          - text: "Recomendaciones del equipo"
+            href: ./recomendaciones-equipo.qmd
       - section: "Medellín"
         contents:
-          - text: "Recomendaciones de Medellín"
-            href: ./medellin/index.qmd
+          - text: "Recomendaciones del equipo"
+            href: ./recomendaciones-equipo.qmd
 
 format:
   html:
     toc: true
+    toc-location: right
     theme:
       light: [cosmo]
+    css: assets/custom.css
     code-copy: true
     code-overflow: wrap
     toc-title: "En esta página"
@@ -71,6 +80,10 @@ format:
       sidebar-width: 250px
       body-width: 900px
       margin-width: 300px
+    include-after-body: assets/toc-metadata.html
+
+filters:
+  - _extensions/git-dates/git-dates.lua
 
 language:
   search-text-placeholder: Buscar en el sitio

@@ -1,230 +1,53 @@
 ---
-title: "Diario de viaje de Kelly: Edición Colombia"
-abstract: |
-  Bienvenida al diario de viaje de Kelly Montano. Este sitio documenta mi experiencia preparándome para visitar Colombia por primera vez. Aquí encontrarás mis impresiones de Lima, mi ciudad natal, y las recomendaciones que mis amigos de IPA me han dado sobre Bogotá, Cali y Medellín.
+title: "Bienvenidos a mi diario de viaje"
+abstract: "Un espacio para compartir experiencias de viaje, recomendaciones y descubrimientos de las ciudades que visito por trabajo y placer."
+
+keywords:
+  - viajes
+  - lima
+  - callao
+  - turismo
+  - recomendaciones
+
 authors-ipa:
-  - "Kelly Montano"
-contributors:
-  - "David Torres"
-  - "Equipo IPA Colombia"
-keywords: ["viajes", "Colombia", "Lima", "tutorial", "Quarto"]
+  - "Kelly Montaño"
+
+# contributors:
+  
 license:
   text: "CC BY-SA"
   url: https://creativecommons.org/licenses/by-sa/4.0/
----
-
-## Sobre Kelly
-
-¡Hola! Soy Kelly Montano, una investigadora de IPA basada en Lima, Perú. Este es mi diario de viaje donde comparto:
-
-- Mis experiencias y recomendaciones sobre Lima
-- Las recomendaciones que he recibido de amigos sobre Colombia
-- Consejos prácticos para viajeros
-
-::: {.callout-note}
-## Propósito de este sitio
-
-Este sitio también sirve como un **ejemplo educativo** de cómo usar Quarto para crear documentación web. Verás ejemplos de todas las funcionalidades principales de Quarto a lo largo de estas páginas.
-:::
-
-## Mi ciudad: Lima, Perú
-
-### Introducción a Lima
-
-Lima es la capital del Perú y mi hogar. Con más de 10 millones de habitantes, es una metrópolis vibrante que combina historia colonial, sitios arqueológicos precolombinos y modernidad cosmopolita.
-
-::: {.callout-tip}
-## ¿Sabías que...?
-
-Lima es conocida como la "Ciudad de los Reyes" y fue fundada en 1535 por Francisco Pizarro. El centro histórico de Lima es Patrimonio de la Humanidad según la UNESCO.
-:::
-
-### Datos básicos de Lima
-
-La siguiente tabla resume información esencial sobre Lima:
-
-| Categoría | Información |
-|-----------|-------------|
-| **Población** | ~10.5 millones |
-| **Idioma oficial** | Español |
-| **Moneda** | Sol peruano (PEN) |
-| **Clima** | Templado, húmedo, sin lluvias |
-| **Mejor época para visitar** | Diciembre - Abril |
-| **Zona horaria** | UTC-5 |
-
-: Datos básicos de Lima {#tbl-lima-datos}
-
-### Mis lugares favoritos en Lima
-
-#### Comida limeña
-
-Como buena limeña, la comida es fundamental en mi vida. Lima es la capital gastronómica de América Latina, y estos son algunos de mis platos favoritos:
-
-1. **Ceviche** - El plato peruano por excelencia
-2. **Lomo saltado** - Fusión chino-peruana deliciosa
-3. **Anticuchos** - Brochetas de corazón de res
-4. **Causa limeña** - Pastel de papa amarilla
-5. **Ají de gallina** - Pollo en salsa cremosa de ají
-
-::: {.callout-important}
-## Recomendación importante
-
-Si visitas Lima, **debes** probar el ceviche en un buen restaurante. La frescura del pescado es crucial. Mis recomendaciones: La Mar, Pescados Capitales o El Mercado.
-:::
-
-#### Lugares turísticos
-
-Aquí hay una lista de mis lugares favoritos para visitar en Lima:
-
-- **Miraflores**: Distrito moderno con vista al mar
-    - Parque Kennedy (con sus famosos gatos)
-    - Larcomar (centro comercial con vista al océano)
-    - Malecón de Miraflores (ideal para caminar o hacer ejercicio)
-- **Centro Histórico**:
-    - Plaza Mayor de Lima
-    - Catedral de Lima
-    - Palacio de Gobierno
-- **Barranco**: Distrito bohemio y artístico
-    - Puente de los Suspiros
-    - Galerías de arte
-    - Vida nocturna animada
-
-### Clima de Lima
-
-::: {.callout-warning}
-## Sobre el clima limeño
-
-Lima tiene un clima peculiar. Aunque está en una zona tropical, el clima es templado y húmedo durante todo el año debido a la Corriente de Humboldt. No llueve casi nunca, pero el cielo suele estar nublado de mayo a noviembre (la "garúa").
-:::
-
-### Usando tabs: Transporte en Lima
-
-::: {.panel-tabset}
-
-## Taxi/Uber
-
-La forma más cómoda de moverse por Lima es usando taxis o aplicaciones como Uber, Cabify o Beat. Los precios son relativamente económicos comparados con otras capitales.
-
-## Metropolitano
-
-El Metropolitano es el sistema de Bus Rapid Transit (BRT) de Lima. Es eficiente y económico, pero puede estar muy lleno en horas punta.
-
-## Metro
-
-Lima tiene 2 líneas de metro:
-
-- **Línea 1**: Conecta el sur con el este de la ciudad
-- **Línea 2**: En construcción (conectará el este con el oeste)
-
-## Buses
-
-Los buses públicos son económicos pero pueden ser confusos para turistas. No hay un sistema integrado de rutas fácil de entender.
-
-:::
-
-## Preparándome para Colombia
-
-### ¿Por qué Colombia?
-
-Trabajo en IPA y tengo varios colegas colombianos maravillosos que me han invitado a visitar su país. He escuchado cosas increíbles sobre Colombia y estoy emocionada de finalmente conocerla.
-
-### Ciudades que visitaré
-
-Durante mi viaje a Colombia, planeo visitar tres ciudades principales:
-
-::: {.panel-tabset}
-
-## Bogotá
-
-La capital de Colombia. David Torres, mi colega de IPA, me ha dado recomendaciones detalladas sobre qué hacer allí. Estoy emocionada de conocer La Candelaria y probar la comida bogotana.
-
-## Cali
-
-Conocida como la capital mundial de la salsa. Aunque no sé bailar muy bien, estoy lista para intentarlo. También quiero conocer el Cristo Rey.
-
-## Medellín
-
-La ciudad de la eterna primavera. He oído que la transformación de Medellín es impresionante y quiero conocer el sistema de metrocable.
-
-:::
-
-### Comparando Lima y Colombia
-
-::: {layout="[[1,1], [1]]"}
-
-#### Similitudes
-
-- Ambos países comparten historia colonial española
-- Gastronomía rica y variada
-- Geografía diversa (costa, montaña, selva)
-- Gente cálida y hospitalaria
-
-#### Diferencias
-
-- Colombia tiene mayor diversidad climática en distancias cortas
-- El español colombiano tiene un acento diferente
-- Colombia es más montañosa
-- La salsa es más importante en Colombia
-
-#### Mi curiosidad principal
-
-Estoy particularmente curiosa por experimentar las diferencias culturales entre Perú y Colombia, especialmente en términos de comida, música y expresiones coloquiales.
-
-:::
-
-## Expresiones que debo aprender
-
-Mis amigos colombianos me han enseñado algunas expresiones que debo conocer:
-
-| Expresión | Significado | Equivalente en Perú |
-|-----------|-------------|---------------------|
-| ¡Bacano! | Muy bueno, genial | ¡Chevere! |
-| Parce | Amigo, compadre | Pata, causa |
-| ¿Qué más? | ¿Qué tal? ¿Cómo estás? | ¿Qué tal? |
-| Una pola | Una cerveza | Una chela |
-| ¡Qué chimba! | ¡Qué bueno! | ¡Qué bacán! |
-
-: Expresiones colombianas vs. peruanas {#tbl-expresiones}
-
-::: {.callout-caution collapse="true"}
-## Advertencia sobre modismos
-
-Los modismos pueden tener significados muy diferentes en distintos países. Antes de usar una expresión nueva, ¡asegúrate de conocer bien su significado en el contexto local!
-:::
-
-## Citas inspiradoras
-
-Como viajera primeriza a Colombia, estas citas resuenan conmigo:
-
-> "Viajar es fatal para los prejuicios, la intolerancia y la estrechez de mente."
->
-> --- Mark Twain
-
-Y una más específica sobre Colombia:
-
-> "Colombia es un país de contrastes donde encontrarás la calidez de su gente y la belleza de sus paisajes en cada rincón."
->
-> --- Gabriel García Márquez (parafraseado)
-
-## Enlaces útiles
-
-Para preparar mi viaje, he estado consultando estos recursos:
-
-- [Colombia Travel - Sitio oficial de turismo](https://www.colombia.travel/)
-- [ProColombia - Marca país](https://www.procolombia.co/)
-- [Lonely Planet - Colombia](https://www.lonelyplanet.com/colombia)
-- [IPA Global](https://www.poverty-action.org/)
-
-## Conclusión
-
-Este sitio web es mi forma de documentar mi viaje y compartir información útil. A medida que visite cada ciudad, iré actualizando las secciones correspondientes con mis experiencias reales.
-
-::: {.callout-note}
-## Sobre este proyecto
-
-Este sitio fue creado con [Quarto](https://quarto.org/), una herramienta de código abierto para publicación técnica y científica. Es perfecta para crear documentación, blogs, libros y sitios web.
-:::
 
 ---
 
-*Última actualización: Enero 2026*
+
+## Hola, soy Kelly
+
+Una economista trabajando en investigación y políticas públicas, que vive en Lima, Perú. Este diario es mi forma de documentar los lugares que visito y compartir las mejores recomendaciones que recibo de personas locales.
+
+Por mi trabajo, viajo frecuentemente y he descubierto que las mejores recomendaciones no vienen de guías turísticas, sino de quienes viven en cada ciudad y conocen sus secretos mejor guardados.
+
+## El diario
+
+Este sitio tiene dos propósitos:
+
+1. **Compartir recomendaciones** de viaje auténticas y útiles
+2. **Servir como proyecto educativo** para aprender a usar Quarto
+
+### Contenido
+
+- **[Sobre mi ciudad](lima.qmd)** - Te cuento sobre Lima y el Callao, mi ciudad natal, usando todos los features de Quarto
+- **[Bogotá](bogota/recomendacion-david.qmd)** - Recomendaciones de la capital colombiana
+- **[Cali](cali/recomendaciones-equipo.qmd)** - La capital mundial de la salsa
+- **[Medellín](medellin/recomendaciones-equipo.qmd)** - La ciudad de la eterna primavera
+
+## Contribuye
+
+¿Eres de alguna de estas ciudades? **Tu aporte es bienvenido**. Cada persona puede agregar sus propias recomendaciones y, al mismo tiempo, aprender a crear contenido web con Quarto.
+
+Es simple:
+
+1. Elige tu ciudad
+2. Crea tu página con recomendaciones
+3. Aprende Quarto en el proceso
+

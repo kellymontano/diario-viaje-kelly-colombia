@@ -1,0 +1,234 @@
+---
+# ============================================================================
+# PLANTILLA PARA RECOMENDACIONES DE CIUDADES
+# Copia este archivo y personalízalo con tus propias recomendaciones
+# ============================================================================
+
+# Cambia el título por el nombre de tu ciudad o tu enfoque
+title: "Nombre de tu ciudad: Un subtítulo atractivo"
+
+# Escribe un breve resumen (2-3 líneas) de qué encontrarán en esta página
+abstract: |
+  Describe brevemente qué tipo de recomendaciones encontrarán aquí: lugares, comida, tips de transporte, etc. Hazlo atractivo para que quieran seguir leyendo.
+
+# Agrega tu nombre como autor
+authors-ipa:
+  - "Tu Nombre"
+
+# Si otras personas contribuyeron, agrégalas aquí
+contributors:
+  - "Nombre del colaborador 1"
+  - "Nombre del colaborador 2"
+
+# Palabras clave que describan tu contenido
+keywords: ["ciudad", "país", "viajes", "gastronomía", "turismo"]
+
+# Licencia del contenido
+license:
+  text: "CC BY-SA"
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+---
+
+<!-- ========================================================================
+     A CONTINUACIÓN EMPIEZA EL CONTENIDO DE TU PÁGINA
+     ======================================================================== -->
+
+## Por qué vale la pena visitar [Tu Ciudad]
+
+Escribe una introducción atractiva sobre tu ciudad. Cuenta qué la hace especial, única o interesante. Puedes incluir:
+
+- Población y ubicación básica
+- Un dato curioso o característico
+- Por qué te gusta a ti personalmente
+
+<!-- CALLOUT TIP: Usa callouts para destacar información importante -->
+::: {.callout-tip}
+## Consejo local
+
+Agrega un tip útil para visitantes. Por ejemplo: "Los primeros días puede hacer mucho calor, mantente hidratado" o "La ciudad está en altura, tómate las cosas con calma".
+:::
+
+## Lugares imperdibles
+
+### [Nombre del lugar 1]
+
+Describe el lugar y por qué vale la pena visitarlo. Sé específico:
+
+- Qué puedes ver o hacer ahí
+- Cuál es el mejor momento para ir
+- Algún consejo práctico
+
+### [Nombre del lugar 2]
+
+Continúa con más lugares. Puedes organizarlos por zonas, por tipo (históricos, modernos, naturales), o como prefieras.
+
+<!-- CALLOUT NOTE: Usa 'note' para información adicional -->
+::: {.callout-note}
+## Dato interesante
+
+Comparte un dato histórico, cultural o curioso sobre algún lugar que mencionaste.
+:::
+
+## La comida
+
+Si hay algo que no puedes perderte cuando se trata de comida, ponlo aquí. Puedes listar platos típicos o restaurantes recomendados.
+
+<!-- TABLA: Una forma clara de organizar información -->
+| Plato | Descripción | Dónde probarlo |
+|-------|-------------|----------------|
+| **Nombre del plato 1** | Breve descripción | Restaurante recomendado |
+| **Nombre del plato 2** | Breve descripción | Restaurante recomendado |
+| **Nombre del plato 3** | Breve descripción | Restaurante recomendado |
+
+: Comida típica de [Tu Ciudad] {#tbl-comida}
+
+<!-- CALLOUT IMPORTANT: Para recomendaciones que no se pueden perder -->
+::: {.callout-important}
+## Parada obligatoria
+
+Menciona ese lugar o restaurante que NADIE debería perderse. Explica por qué es tan especial.
+:::
+
+## Expresiones locales
+
+Si tu ciudad tiene expresiones o modismos característicos, compártelos aquí.
+
+| Expresión | Significado | Ejemplo de uso |
+|-----------|-------------|----------------|
+| Expresión 1 | Qué significa | "Ejemplo en una frase" |
+| Expresión 2 | Qué significa | "Ejemplo en una frase" |
+| Expresión 3 | Qué significa | "Ejemplo en una frase" |
+
+: Expresiones locales {#tbl-expresiones}
+
+## Clima y qué llevar
+
+<!-- LAYOUT DE COLUMNAS: Para organizar información en dos columnas -->
+::: {layout="[[1,1]]"}
+
+### El clima
+
+Describe el clima de tu ciudad:
+
+- Temperatura promedio
+- Temporadas de lluvia/seco
+- Mejor época para visitar
+
+### Qué traer
+
+Lista lo esencial que un visitante debería empacar:
+
+- Tipo de ropa
+- Accesorios útiles (paraguas, bloqueador, etc.)
+- Zapatos recomendados
+
+:::
+
+<!-- CALLOUT WARNING: Para advertencias importantes -->
+::: {.callout-warning}
+## Ten en cuenta
+
+Menciona alguna advertencia importante sobre el clima, como cambios bruscos de temperatura, sol fuerte, etc.
+:::
+
+## Transporte
+
+Describe cómo moverse por tu ciudad. Puedes usar tabs para organizar los diferentes medios:
+
+<!-- TABS: Para organizar información relacionada en pestañas -->
+::: {.panel-tabset}
+
+## Transporte público
+
+Describe el sistema de transporte público: metro, buses, etc.
+
+## Taxi/Apps
+
+Información sobre taxis y apps de transporte como Uber, Cabify, etc.
+
+## Otros
+
+Menciona otras opciones: bicicletas, scooters, a pie, etc.
+
+:::
+
+## Tips de seguridad
+
+<!-- CALLOUT CAUTION: Para precauciones importantes -->
+::: {.callout-caution}
+## Recomendaciones de seguridad
+
+Lista consejos básicos de seguridad para visitantes:
+
+1. Primer consejo de seguridad
+2. Segundo consejo
+3. Tercer consejo
+
+Recuerda: usa el sentido común y estarás bien.
+:::
+
+## Enlaces útiles
+
+Lista algunos enlaces útiles para planear la visita:
+
+- [Sitio de turismo oficial](https://example.com)
+- [Sistema de transporte](https://example.com)
+- [Información adicional](https://example.com)
+
+## Para cerrar
+
+Termina con un mensaje personal invitando a visitar tu ciudad. Puedes incluir una frase memorable o tu consejo final.
+
+---
+
+<!-- ========================================================================
+     GUÍA RÁPIDA DE ELEMENTOS DE QUARTO
+     ======================================================================== -->
+
+<!--
+## Elementos que puedes usar:
+
+1. CALLOUTS - Para destacar información:
+   ::: {.callout-note}
+   ::: {.callout-tip}
+   ::: {.callout-warning}
+   ::: {.callout-important}
+   ::: {.callout-caution}
+
+   Agregar collapse="true" para que empiece colapsado:
+   ::: {.callout-tip collapse="true"}
+
+2. TABLAS - Para organizar información:
+   | Columna 1 | Columna 2 |
+   |-----------|-----------|
+   | Dato 1    | Dato 2    |
+
+3. TABS - Para agrupar contenido relacionado:
+   ::: {.panel-tabset}
+   ## Tab 1
+   Contenido
+   ## Tab 2
+   Más contenido
+   :::
+
+4. LAYOUTS - Para columnas:
+   ::: {layout="[[1,1]]"}
+   Columna 1
+   Columna 2
+   :::
+
+5. LISTAS:
+   - Item con bullet
+   - Otro item
+
+   1. Lista numerada
+   2. Segundo item
+
+6. ENLACES:
+   [Texto del enlace](https://url.com)
+
+7. IMÁGENES:
+   ![Descripción de la imagen](/ruta/imagen.jpg){width=80% fig-align="center"}
+
+Para más información, consulta la documentación de Quarto: https://quarto.org/
+-->

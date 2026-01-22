@@ -35,17 +35,23 @@ Tu trabajo es ayudar a los participantes del taller a:
 
 ```
 diario-viaje-kelly-colombia/
-├── index.qmd                 # Página de inicio (Kelly y Lima)
+├── index.qmd                      # Página principal: Presentación y bienvenida
+├── lima.qmd                       # Sobre Kelly y su ciudad (Lima)
 ├── bogota/
-│   └── index.qmd            # Recomendaciones de Bogotá
+│   ├── recomendacion-david.qmd   # Recomendaciones de David
+│   └── [más archivos aquí]       # Múltiples personas pueden contribuir
 ├── cali/
-│   └── index.qmd            # Recomendaciones de Cali
+│   ├── recomendaciones-equipo.qmd
+│   └── [más archivos aquí]       # Múltiples personas pueden contribuir
 ├── medellin/
-│   └── index.qmd            # Recomendaciones de Medellín
-├── _quarto.yml              # Configuración del sitio
-├── Justfile                 # Comandos de automatización
-├── assets/                  # Archivos de estilo y recursos
-└── CLAUDE.md               # Este archivo
+│   ├── recomendaciones-equipo.qmd
+│   └── [más archivos aquí]       # Múltiples personas pueden contribuir
+├── docs/
+│   └── ejemplo-ciudad.qmd        # Plantilla de referencia (no se renderiza)
+├── _quarto.yml                   # Configuración del sitio
+├── Justfile                      # Comandos de automatización
+├── assets/                       # Archivos de estilo y recursos
+└── CLAUDE.md                     # Este archivo
 ```
 
 ## Comandos esenciales
@@ -64,10 +70,10 @@ quarto preview
 
 ```bash
 # Verificar estilo de escritura
-just vale-file ruta/al/archivo.qmd
+just vale-file bogota/recomendacion-david.qmd
 
 # Formatear markdown
-just fmt-md ruta/al/archivo.qmd
+just fmt-md bogota/recomendacion-maria.qmd
 ```
 
 ### Crear nueva página
@@ -83,9 +89,11 @@ just new-page ruta/nueva-pagina.qmd
 Cada participante debe:
 
 1. Elegir una de las tres ciudades (Bogotá, Cali o Medellín)
-2. Editar la página correspondiente agregando sus propias recomendaciones
-3. Usar diversos elementos de Quarto (callouts, tablas, tabs, etc.)
+2. Crear un nuevo archivo dentro de la carpeta de la ciudad con su nombre (ej: `bogota/recomendacion-maria.qmd`)
+3. Agregar sus propias recomendaciones usando diversos elementos de Quarto (callouts, tablas, tabs, etc.)
 4. Experimentar con el formato y la estructura
+
+**Importante**: Múltiples personas pueden contribuir a la misma ciudad. Cada persona crea su propio archivo dentro de la carpeta correspondiente.
 
 ### Secciones sugeridas
 
@@ -122,10 +130,12 @@ Este proyecto es una versión **simplificada** del IPA Research and Data Science
 
 ### Si alguien está perdido
 
-1. Muéstrales la página index.qmd como ejemplo completo
+1. Muéstrales el archivo `docs/ejemplo-ciudad.qmd` como referencia completa
 2. Explica la estructura básica de un archivo .qmd
 3. Ayúdalos a entender el YAML frontmatter
 4. Guíalos paso a paso en la creación de su primer callout o tabla
+5. Recuérdales que cada ciudad tiene su carpeta (`bogota/`, `cali/`, `medellin/`) donde pueden crear su archivo de recomendaciones
+6. Pueden usar el comando `just new-page bogota/recomendacion-sunombre.qmd` para crear un nuevo archivo
 
 ### Si alguien tiene errores
 
@@ -189,17 +199,20 @@ Cuando trabajes con este proyecto:
 # Ver el sitio en vivo
 just preview-docs
 
+# Crear un nuevo archivo de recomendaciones
+just new-page bogota/recomendacion-maria.qmd
+
 # Verificar un archivo
-just vale-file archivo.qmd
+just vale-file bogota/recomendacion-maria.qmd
 
 # Formatear un archivo
-just fmt-md archivo.qmd
+just fmt-md bogota/recomendacion-maria.qmd
 
 # Formatear todo
 just fmt-all
 
-# Crear página nueva
-just new-page ruta/nombre.qmd
+# Ver el archivo de ejemplo
+# El archivo docs/ejemplo-ciudad.qmd tiene todas las opciones de formato
 ```
 
 ---

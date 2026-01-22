@@ -1,0 +1,284 @@
+---
+title: "Ejemplo: Estructura de página de ciudad"
+abstract: |
+  Este archivo sirve como referencia para crear páginas de ciudades. Incluye ejemplos de todas las características de Quarto que puedes usar.
+authors-ipa:
+  - "Tu Nombre Aquí"
+contributors:
+  - "Kelly Montano"
+keywords: ["ejemplo", "plantilla", "tutorial", "Quarto"]
+license:
+  text: "CC BY-SA"
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+---
+
+::: {.callout-note}
+## Este es un archivo de referencia
+
+Este archivo NO se renderiza en el sitio web. Está aquí solo como ejemplo para que veas cómo estructurar tu contenido. Puedes copiarlo y adaptarlo para crear tu propia página.
+:::
+
+## Introducción a [Tu Ciudad]
+
+Empieza con una breve introducción a la ciudad:
+
+- ¿Dónde está ubicada?
+- ¿Cuántos habitantes tiene?
+- ¿Por qué es conocida?
+- ¿Qué la hace especial?
+
+## Ejemplo de callout (nota)
+
+::: {.callout-note}
+## Título del callout
+
+Usa callouts para resaltar información importante. Hay varios tipos: note, tip, warning, important, caution.
+:::
+
+## Ejemplo de callout (consejo)
+
+::: {.callout-tip}
+## Consejo útil
+
+Los callouts tipo "tip" son perfectos para consejos prácticos o recomendaciones personales.
+:::
+
+## Ejemplo de callout (advertencia)
+
+::: {.callout-warning}
+## Ten cuidado con esto
+
+Usa "warning" para advertencias o cosas que los visitantes deben saber para evitar problemas.
+:::
+
+## Ejemplo de callout (importante)
+
+::: {.callout-important}
+## Esto es importante
+
+Use "important" para información crítica que no debe pasarse por alto.
+:::
+
+## Ejemplo de callout (precaución)
+
+::: {.callout-caution collapse="true"}
+## Precaución adicional
+
+Los callouts pueden ser colapsables usando `collapse="true"`. Es útil para información adicional que no todos necesitan ver de inmediato.
+:::
+
+## Lugares imperdibles
+
+### Lugar 1
+
+Descripción del lugar y por qué visitarlo.
+
+**Características:**
+
+- Característica 1
+- Característica 2
+- Característica 3
+
+### Lugar 2
+
+Puedes organizar lugares usando listas numeradas también:
+
+1. **Primer atractivo**: Descripción
+2. **Segundo atractivo**: Descripción
+3. **Tercer atractivo**: Descripción
+
+## Ejemplo de tabla: Comida típica
+
+Las tablas son excelentes para organizar información comparativa:
+
+| Plato | Descripción | Dónde probarlo |
+|-------|-------------|----------------|
+| **Plato 1** | Descripción breve | Restaurante recomendado |
+| **Plato 2** | Descripción breve | Otro restaurante |
+| **Plato 3** | Descripción breve | Lugar específico |
+
+: Comida típica de [Tu Ciudad] {#tbl-comida}
+
+## Ejemplo de tabs (pestañas)
+
+Los tabs son perfectos para organizar información relacionada en categorías:
+
+::: {.panel-tabset}
+
+## Opción 1
+
+Contenido de la primera pestaña.
+
+- Punto 1
+- Punto 2
+- Punto 3
+
+## Opción 2
+
+Contenido de la segunda pestaña.
+
+- Otro punto 1
+- Otro punto 2
+
+## Opción 3
+
+Contenido de la tercera pestaña.
+
+- Más información
+- Más detalles
+
+:::
+
+## Ejemplo de layout de columnas
+
+Puedes usar layouts para poner contenido en columnas paralelas:
+
+::: {layout="[[1,1]]"}
+
+### Columna izquierda
+
+Información en la columna izquierda:
+
+- Punto A
+- Punto B
+- Punto C
+
+### Columna derecha
+
+Información en la columna derecha:
+
+- Punto X
+- Punto Y
+- Punto Z
+
+:::
+
+## Ejemplo de layout más complejo
+
+También puedes hacer layouts con más filas:
+
+::: {layout="[[1,1], [1]]"}
+
+#### Primera columna
+
+Contenido de la primera columna de la primera fila.
+
+#### Segunda columna
+
+Contenido de la segunda columna de la primera fila.
+
+#### Fila completa
+
+Este contenido ocupa toda la fila inferior.
+
+:::
+
+## Expresiones o vocabulario local
+
+Si quieres incluir expresiones locales, una tabla funciona bien:
+
+| Expresión | Significado | Ejemplo de uso |
+|-----------|-------------|----------------|
+| "Expresión 1" | Qué significa | "Ejemplo de cómo se usa" |
+| "Expresión 2" | Qué significa | "Otro ejemplo" |
+
+: Expresiones locales {#tbl-expresiones}
+
+## Clima y qué llevar
+
+::: {layout="[[1,1]]"}
+
+### Sobre el clima
+
+Describe el clima:
+
+- Temperatura promedio
+- Época de lluvias
+- Mejor época para visitar
+- Características especiales
+
+### Qué empacar
+
+Lista de cosas esenciales:
+
+- Item 1
+- Item 2
+- Item 3
+- Item 4
+
+:::
+
+## Transporte
+
+### Opciones de transporte
+
+Describe las opciones disponibles:
+
+::: {.panel-tabset}
+
+## Transporte público
+
+- Metro/Bus
+- Precios
+- Cómo funciona
+
+## Taxis y apps
+
+- Uber/Cabify
+- Taxis locales
+- Consejos
+
+## Otros
+
+- Bicicleta
+- Caminando
+- Otros medios
+
+:::
+
+## Consejos prácticos
+
+### Seguridad
+
+::: {.callout-important}
+## Consejos de seguridad
+
+Lista de consejos de seguridad importantes para visitantes:
+
+1. Consejo 1
+2. Consejo 2
+3. Consejo 3
+:::
+
+### Mejor época para visitar
+
+Explica cuándo es mejor visitar y por qué.
+
+## Enlaces útiles
+
+Lista de recursos online:
+
+- [Sitio de turismo oficial](https://ejemplo.com)
+- [Transporte público](https://ejemplo.com)
+- [Guía de eventos](https://ejemplo.com)
+
+## Conclusión
+
+Cierra con un resumen o mensaje final invitando a visitar la ciudad.
+
+::: {.callout-note}
+## Nota para participantes del taller
+
+Recuerda que puedes:
+
+- Cambiar cualquier sección
+- Agregar o quitar contenido
+- Usar diferentes tipos de callouts
+- Incluir imágenes si las tienes
+- Experimentar con el formato
+- ¡Ser creativo!
+:::
+
+---
+
+*Última actualización: [Fecha]*

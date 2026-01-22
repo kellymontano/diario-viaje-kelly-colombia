@@ -1,0 +1,265 @@
+---
+# Este es el YAML frontmatter: contiene los metadatos de la página
+# Incluye título, resumen, autor, palabras clave y licencia
+title: "Lima y Callao: Mi ciudad, tu próximo destino"
+
+abstract: "Una guía completa sobre Lima y el Callao, mis ciudades de toda la vida. Todo lo que necesitas saber para descubrir la capital gastronómica de América Latina: lugares imperdibles, comida increíble y consejos locales."
+
+authors-ipa:
+  - "Kelly Montaño"
+  - 
+keywords: ["Lima", "Perú", "Callao", "viajes", "gastronomía"]
+
+license:
+  text: "CC BY-SA"
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+  
+---
+
+<!-- Este archivo es un ejemplo completo de todas las características de Quarto -->
+
+## Mi ciudad: Lima y Callao, en Perú
+
+Esta página está dedicada a mis ciudades: Lima, donde vivo, y el Callao, donde nací. Son dos ciudades que técnicamente están separadas pero que en realidad funcionan como una sola área metropolitana enorme y fascinante. Aquí te cuento todo lo que necesitas saber para descubrirlas como local.
+
+### Lo esencial
+
+Lima es la capital del Perú y una de las metrópolis más grandes de América Latina. Con más de 10 millones de habitantes, es una ciudad que combina historia colonial (Patrimonio de la Humanidad según UNESCO), sitios arqueológicos precolombinos y modernidad cosmopolita. Pero sobre todo, es la capital gastronómica de América Latina, y eso no es exageración.
+
+<!-- IMÁGENES: Usa la sintaxis ![alt text](ruta/imagen.jpg) -->
+<!-- Puedes controlar el tamaño con {width=XX%} y la alineación con fig-align -->
+
+![Vista de Lima moderna con el malecón y el océano Pacífico. Vinces C. (2017)](/assets/images/lima.jpg){width=80% fig-align="center"}
+
+<!-- CALLOUTS: Usan la sintaxis ::: {.callout-tipo} -->
+<!-- Tipos disponibles: note, tip, warning, important, caution -->
+<!-- Opciones adicionales: -->
+<!-- - collapse="true": El callout empieza colapsado (cerrado) -->
+<!-- - icon=false: Quita el ícono del callout -->
+<!-- - Ejemplo: ::: {.callout-note collapse="true" icon=false} -->
+
+::: {.callout-tip}
+
+## ¿Sabías que...?
+
+Lima es conocida como la "Ciudad de los Reyes" y fue fundada en 1535 por Francisco Pizarro. El centro histórico de Lima es Patrimonio de la Humanidad según la UNESCO.
+
+:::
+
+### El Callao: Mi ciudad natal
+
+Aunque ahora vivo en Lima, nací y crecí en el Callao, la principal ciudad portuaria del Perú. El Callao es una región especial, oficialmente llamada "Provincia Constitucional del Callao", y está tan conectada con Lima que muchos consideran ambas ciudades como una sola área metropolitana.
+
+![El Centro Histórico del Callao, declarado de interés nacional para el desarrollo turístico. El Peruano (2023).](/assets/images/callao.jpg){width=80% fig-align="center"}
+
+
+<!-- Callout tipo "note" para información general -->
+
+::: {.callout-note}
+
+## El Callao y Lima
+
+El Callao es técnicamente una región diferente a Lima, pero están completamente integradas. De hecho, el Aeropuerto Internacional Jorge Chávez, que sirve a Lima, está ubicado en el Callao.
+
+:::
+
+#### Lo especial del Callao
+
+El Callao tiene una identidad única y fuerte. Algunos aspectos que lo hacen especial:
+
+<!-- LISTAS CON BULLETS: Usa - o * al inicio de cada línea -->
+- **Puerto principal del Perú**: Por aquí entra y sale gran parte del comercio internacional del país
+- **Historia naval**: El Real Felipe, una fortaleza del siglo XVIII, es testimonio de la importancia estratégica del Callao
+- **Gastronomía marina**: Al ser ciudad portuaria, aquí se consigue el pescado más fresco
+- **Cultura propia**: El Callao tiene su propio estilo, jerga y tradiciones
+- **La Punta**: Un distrito tradicional con casas republicanas y un malecón hermoso
+
+<!-- Callout tipo "important" para información crucial -->
+::: {.callout-important}
+
+## Recomendación chalacos
+
+Si visitas el Callao, no te pierdas:
+
+<!-- LISTAS NUMERADAS: Usa 1. 2. 3. al inicio de cada línea -->
+1. **La Fortaleza del Real Felipe**: Museo histórico impresionante
+2. **La Punta**: Pasea por el malecón y disfruta del ambiente tranquilo
+3. **Cantolao**: Playa popular entre los chalacos (gentilicio de los habitantes del Callao)
+4. **Cevicherías locales**: Aquí el ceviche es aún más fresco, ¡si es posible!
+   
+:::
+
+<!-- CALLOUT SIN ICONO: Usa icon=false para quitar el ícono -->
+::: {.callout-tip icon=false collapse="true"}
+
+## Historia chalaca
+
+El nombre "Callao" proviene del quechua "kallao" que significa "rocas". Los chalacos son conocidos por su carácter fuerte y directo, y tienen un gran orgullo por su identidad portuaria. El Callao fue fundado en 1537 y ha sido testigo de importantes batallas navales y eventos históricos del Perú.
+
+:::
+
+### Datos básicos de Lima
+
+<!-- TABLAS: Usa | para separar columnas y --- para separar el encabezado -->
+<!-- El texto después de : es el caption, y {#tbl-id} es el ID para referencias cruzadas -->
+La siguiente tabla resume información esencial sobre Lima:
+
+| Categoría | Información |
+|-----------|-------------|
+| **Población** | ~10.5 millones |
+| **Idioma oficial** | Español |
+| **Moneda** | Sol peruano (PEN) |
+| **Clima** | Templado, húmedo, sin lluvias |
+| **Mejor época para visitar** | Diciembre - Abril |
+| **Zona horaria** | UTC-5 |
+
+: Datos básicos de Lima {#tbl-lima-datos}
+
+<!-- CALLOUT COLAPSABLE: Usa collapse="true" para que empiece cerrado -->
+::: {.callout-note collapse="true"}
+
+## Datos adicionales sobre Lima
+
+Si quieres profundizar, aquí hay más información interesante:
+
+- Lima fue la ciudad más importante de América del Sur durante la época colonial
+- El Aeropuerto Internacional Jorge Chávez es el hub aéreo más importante de Sudamérica
+- Lima tiene más de 50 museos y galerías de arte
+- La ciudad fue nombrada Capital Gastronómica de América en 2006
+
+:::
+
+### Lugares imperdibles en Lima
+
+#### La comida (lo mejor de Lima)
+
+Si hay algo por lo que vale la pena venir a Lima, es por la comida. Lima es la capital gastronómica de América Latina, y estos son los platos que no te puedes perder:
+
+1. **Ceviche** - El plato peruano por excelencia
+2. **Lomo saltado** - Fusión chino-peruana deliciosa
+3. **Anticuchos** - Brochetas de corazón de res
+4. **Causa limeña** - Pastel de papa amarilla
+5. **Ají de gallina** - Pollo en salsa cremosa de ají
+
+::: {.callout-important}
+
+## Recomendación importante
+
+Si visitas Lima, **debes** probar el ceviche en un buen restaurante. La frescura del pescado es crucial. Mis recomendaciones: La Mar, Pescados Capitales o El Mercado.
+
+:::
+
+<!-- CALLOUT WARNING COLAPSABLE: Combina tipo warning con collapse -->
+::: {.callout-warning collapse="true"}
+
+## Advertencia para visitantes
+
+Ten cuidado con los restaurantes turísticos que cobran precios elevados. Siempre verifica que el restaurante tenga buena higiene y que el pescado se vea fresco.
+
+:::
+
+#### Lugares que tienes que conocer
+
+<!-- LISTAS ANIDADAS: Usa espacios para crear subniveles -->
+Los lugares esenciales que no te puedes perder en Lima:
+
+- **Miraflores**: Distrito moderno con vista al mar
+    - Parque Kennedy (con sus famosos gatos)
+    - Larcomar (centro comercial con vista al océano)
+    - Malecón de Miraflores (ideal para caminar o hacer ejercicio)
+- **Centro Histórico**:
+    - Plaza Mayor de Lima
+    - Catedral de Lima
+    - Palacio de Gobierno
+- **Barranco**: Distrito bohemio y artístico
+    - Puente de los Suspiros
+    - Galerías de arte
+    - Vida nocturna animada
+
+### Clima de Lima
+
+<!-- Callout tipo "warning" para advertencias -->
+::: {.callout-warning}
+
+## Lima, la gris
+
+Lima tiene un clima peculiar. Aunque está en una zona tropical, el clima es templado y húmedo durante todo el año debido a la Corriente de Humboldt. No llueve casi nunca, pero el cielo suele estar nublado de mayo a noviembre.
+
+:::
+
+### Transporte en Lima
+
+<!-- TABS (panel-tabset): Para organizar contenido relacionado en pestañas -->
+<!-- Usa ::: {.panel-tabset} y luego ## para cada pestaña -->
+::: {.panel-tabset}
+
+## Taxi/Uber
+
+La forma más cómoda de moverse por Lima es usando taxis o aplicaciones como Uber, Cabify o Beat. Los precios son relativamente económicos comparados con otras capitales.
+
+## Metropolitano
+
+El Metropolitano es el sistema de Bus Rapid Transit (BRT) de Lima. Es eficiente y económico, pero puede estar muy lleno en horas punta.
+
+## Metro
+
+Lima tiene 2 líneas de metro:
+
+- **Línea 1**: Conecta el sur con el este de la ciudad
+- **Línea 2**: En construcción (conectará el este con el oeste)
+
+## Buses
+
+Los buses públicos son económicos pero pueden ser confusos para turistas. No hay un sistema integrado de rutas fácil de entender.
+
+:::
+
+<!-- CALLOUT CAUTION COLAPSABLE: Para precauciones que no son urgentes -->
+::: {.callout-caution collapse="true"}
+
+## Precauciones en el transporte público
+
+Cuando uses transporte público en Lima:
+
+- Cuida tus pertenencias en horas punta
+- Evita mostrar objetos de valor (celulares caros, joyas)
+- Ten cambio pequeño, muchos buses no aceptan billetes grandes
+- Planifica tu ruta con anticipación usando Google Maps
+- En taxis, siempre usa aplicaciones como Uber o Beat por seguridad
+  
+:::
+
+## Expresiones peruanas y su significado
+
+Si visitas Lima, o Perú en general, estas expresiones te van a ayudar a entender mejor a los locales:
+
+<!-- REFERENCIAS CRUZADAS: Usa @tbl-id para referenciar tablas -->
+<!-- Puedes referenciar esta tabla como @tbl-expresiones -->
+| Expresión | Significado | Contexto de uso |
+|-----------|-------------|-----------------|
+| ¡Chévere! | Muy bueno, genial | "¡Qué chévere estuvo todo!" |
+| Causa | Amigo, compadre | "¿Qué fue, causa?" |
+| Una chela | Una cerveza | "Vamos por unas chelas" |
+| ¡Qué bacán! | ¡Qué bueno! ¡Excelente! | "¡Bacán la película!" |
+| Jato | Casa | "Vamos a mi jato" |
+| Tono | Fiesta | "Hay un tono en casa de Juan" |
+
+: Expresiones peruanas comunes {#tbl-expresiones}
+
+<!-- CALLOUTS COLAPSABLES: Usa collapse="true" para que el callout empiece colapsado -->
+::: {.callout-caution collapse="true"}
+
+## Advertencia sobre modismos
+
+Los modismos pueden tener significados muy diferentes en distintos países. Antes de usar una expresión nueva, ¡asegúrate de conocer bien su significado en el contexto local!
+
+:::
+
+## Recursos útiles
+
+<!-- ENLACES: Usa [texto](url) para crear enlaces -->
+Aprende más sobre Lima y Perú:
+
+- [PromPerú - Turismo oficial](https://www.promperu.gob.pe/)
+- [Municipalidad de Lima](https://www.munlima.gob.pe/)
+

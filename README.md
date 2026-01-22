@@ -1,10 +1,10 @@
 # Diario de viaje de Kelly: Edición Colombia
 
-Un proyecto educativo para aprender Quarto creando un diario de viaje sobre Colombia.
+Un proyecto educativo para aprender Quarto a través de un diario de viaje.
 
 ## 🎯 Propósito
 
-Este repositorio es un proyecto de práctica diseñado para enseñar cómo usar Quarto para crear sitios web de documentación. Aunque el contenido trata sobre viajes a Colombia, el objetivo real es aprender las herramientas y mejores prácticas del [IPA Research and Data Science Hub](https://data.poverty-action.org/).
+Este repositorio es un proyecto de práctica diseñado para enseñar cómo usar Quarto para crear sitios web de documentación. Aunque el contenido trata sobre viajes, el objetivo real es aprender las herramientas y mejores prácticas del [IPA Research and Data Science Hub](https://data.poverty-action.org/).
 
 ## 📚 ¿Qué aprenderás?
 
@@ -19,16 +19,22 @@ Este repositorio es un proyecto de práctica diseñado para enseñar cómo usar 
 
 ```
 diario-viaje-kelly-colombia/
-├── index.qmd                 # Página de inicio (Kelly y Lima)
+├── index.qmd                      # Página principal: Presentación y bienvenida
+├── lima.qmd                       # Sobre Kelly y su ciudad (Lima)
 ├── bogota/
-│   └── index.qmd            # Recomendaciones de Bogotá
+│   ├── recomendacion-david.qmd   # Recomendaciones de David
+│   └── [más archivos aquí]       # Pueden agregar más recomendaciones
 ├── cali/
-│   └── index.qmd            # Recomendaciones de Cali
+│   ├── recomendaciones-equipo.qmd
+│   └── [más archivos aquí]       # Pueden agregar más recomendaciones
 ├── medellin/
-│   └── index.qmd            # Recomendaciones de Medellín
-├── _quarto.yml              # Configuración del sitio
-├── Justfile                 # Comandos de automatización
-└── CLAUDE.md               # Guía para Claude Code
+│   ├── recomendaciones-equipo.qmd
+│   └── [más archivos aquí]       # Pueden agregar más recomendaciones
+├── docs/
+│   └── ejemplo-ciudad.qmd        # Plantilla de referencia (no se renderiza)
+├── _quarto.yml                   # Configuración del sitio
+├── Justfile                      # Comandos de automatización
+└── CLAUDE.md                     # Guía para Claude Code
 ```
 
 ## 🚀 Inicio rápido
@@ -76,9 +82,12 @@ El sitio se abrirá en tu navegador en `http://localhost:XXXX`
 ### Tu tarea
 
 1. **Elige una ciudad**: Bogotá, Cali o Medellín
-2. **Edita la página**: Agrega tus propias recomendaciones
-3. **Usa elementos de Quarto**: Experimenta con callouts, tablas, tabs, etc.
-4. **Valida tu contenido**: Usa las herramientas de calidad
+2. **Crea tu archivo de recomendaciones**: Dentro de la carpeta de la ciudad, crea un nuevo archivo con tu nombre (ej: `bogota/recomendacion-maria.qmd`)
+3. **Consulta el ejemplo**: Revisa `docs/ejemplo-ciudad.qmd` para ver todas las opciones de formato
+4. **Usa elementos de Quarto**: Experimenta con callouts, tablas, tabs, etc.
+5. **Valida tu contenido**: Usa las herramientas de calidad
+
+**Nota**: Pueden haber múltiples personas contribuyendo a la misma ciudad. Cada persona crea su propio archivo dentro de la carpeta correspondiente.
 
 ### Comandos útiles
 
@@ -86,18 +95,36 @@ El sitio se abrirá en tu navegador en `http://localhost:XXXX`
 # Previsualizar el sitio
 just preview-docs
 
-# Verificar estilo de escritura
-just vale-file bogota/index.qmd
+# Verificar estilo de escritura (ejemplo con Bogotá)
+just vale-file bogota/recomendacion-david.qmd
 
 # Formatear markdown
-just fmt-md bogota/index.qmd
+just fmt-md bogota/recomendacion-maria.qmd
 
 # Formatear todo el proyecto
 just fmt-all
 
-# Crear una nueva página
-just new-page ruta/nueva-pagina.qmd
+# Crear una nueva página de recomendaciones
+# Por ejemplo, si tu nombre es María y elegiste Bogotá:
+just new-page bogota/recomendacion-maria.qmd
+
+# Ver el archivo de ejemplo
+# El archivo docs/ejemplo-ciudad.qmd tiene todas las opciones de formato
 ```
+
+## ✨ Características del diseño
+
+Este sitio incluye:
+
+- **Tipografía elegante**: Combinación de Lora (serif) para títulos y Montserrat (sans-serif) para texto
+- **Paleta de colores profesional**: Tonos granate que dan elegancia y seriedad (granate `#8B2635`, granate oscuro `#6B1F2A`)
+- **Metadatos en el TOC lateral**: Muestra automáticamente autor, contribuidores, fecha de modificación y licencia en el lado derecho
+- **Modo oscuro**: Soporte automático según las preferencias del sistema
+- **Diseño responsivo**: Se adapta a diferentes tamaños de pantalla
+
+### Personalizar el diseño
+
+Para cambiar colores y fuentes, consulta [docs/PERSONALIZACION-DISENO.md](docs/PERSONALIZACION-DISENO.md)
 
 ## 🎨 Elementos de Quarto para practicar
 

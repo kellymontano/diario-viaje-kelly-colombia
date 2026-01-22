@@ -1,0 +1,231 @@
+---
+title: "Bogotá: Una ciudad hecha para vivir"
+abstract: |
+  Mi guía personal de Bogotá, una ciudad que he aprendido a amar y que tiene esa vibra única que mezcla tradición, modernidad y buena energía. Aquí te cuento mis lugares favoritos, la comida que no te puedes perder y tips para moverte como local.
+authors-ipa:
+  - "David Torres"
+contributors:
+  - "Kelly Montano"
+  - "Equipo IPA Colombia"
+keywords: ["Bogotá", "Colombia", "viajes", "lifestyle", "recomendaciones"]
+license:
+  text: "CC BY-SA"
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+---
+
+## Por qué Bogotá es especial
+
+Bogotá tiene algo que otras ciudades no tienen. Está a 2,640 metros sobre el nivel del mar (sí, te vas a cansar las primeras veces que subas escaleras), tiene más de 8 millones de personas viviendo su vida al máximo, y combina edificios coloniales con rascacielos modernos de una forma que simplemente funciona.
+
+No es perfecta, pero tiene personalidad. Y eso es lo que la hace especial.
+
+::: {.callout-tip}
+## Heads up sobre la altura
+
+Los primeros días te va a costar un poco respirar y te vas a cansar más rápido. Es normal, estamos literalmente en las nubes. Tómate las cosas con calma, hidrátate bien y en unos días ya te adaptaste.
+
+:::
+
+## Lugares que me encantan
+
+### La Candelaria: donde Bogotá empezó
+
+Las calles de La Candelaria son puro color y arte urbano. Sí, es turístico, pero con razón. Caminar por ahí es como viajar en el tiempo, pero con buenos cafés y wifi.
+
+**Mis spots favoritos:**
+
+1. **Plaza de Bolívar**
+    - El corazón de Bogotá. Ven un domingo y vas a ver familias, palomas por todos lados, vendedores de maíz y músicos callejeros
+    - Los edificios alrededor son imponentes (Catedral, Capitolio, Palacio de Justicia)
+    - Buen lugar para sentarse a observar la vida pasar
+
+2. **Museo del Oro**
+    - Honestamente, uno de los mejores museos de Latinoamérica
+    - La sala de la ofrenda te deja sin palabras (literalmente es un cuarto lleno de oro brillando)
+    - Ve temprano para evitar las multitudes
+
+3. **Monserrate**
+    - La vista desde arriba es 10/10
+    - Puedes subir en teleférico, funicular o caminando (solo si estás en forma, en serio)
+    - Hay restaurantes arriba, pero son un poco caros
+
+::: {.callout-tip}
+
+## Mi consejo
+
+Sube a Monserrate al amanecer o al atardecer. Ver cómo se prenden las luces de la ciudad mientras se esconde el sol es de esas cosas que no se olvidan. Eso sí, lleva chaqueta porque allá arriba hace frío.
+
+:::
+
+### Usaquén: para el domingo chill
+
+Usaquén tiene esa vibra de pueblo dentro de la ciudad. Los domingos se cierra el centro del barrio y se arma un mercado de pulgas donde encuentras de todo: artesanías, vintage, cosas raras que no sabías que necesitabas.
+
+- **El mercado dominical** es perfecto para caminar sin prisa
+- Hay cafés y restaurantes por todas partes
+- La arquitectura colonial está intacta y es ideal para fotos
+
+### Zona Rosa y Parque 93: para salir
+
+Esta es la zona donde la gente viene a comer bien, tomarse unos drinks y pasarla bien. Es segura, moderna y tiene opciones para todos los gustos:
+
+- Restaurantes de todo tipo (desde sushi hasta parrilla argentina)
+- Bares y discotecas si quieres rumbear
+- Centros comerciales para hacer shopping
+- Buen ambiente en general
+
+## La comida (lo mejor de Bogotá)
+
+Si hay algo por lo que vale la pena venir a Bogotá, es por la comida. En serio. Aquí está lo que tienes que probar sí o sí:
+
+| Plato | Descripción | Dónde probarlo |
+|-------|-------------|----------------|
+| **Ajiaco** | Sopa típica de Bogotá con pollo, papa y mazorca | La Puerta Falsa, Casa Vieja |
+| **Tamal bogotano** | Masa de maíz rellena de carnes, arroz y verduras | La Puerta Falsa |
+| **Obleas** | Galletas finas rellenas de arequipe | Vendedores callejeros |
+| **Chocolate con queso** | Chocolate caliente con queso fresco adentro | La Puerta Falsa |
+
+: Comida típica de Bogotá {#tbl-comida-bogota}
+
+::: {.callout-important}
+
+## Parada obligatoria
+
+**La Puerta Falsa** lleva abierta desde 1816 (sí, leíste bien). Está en La Candelaria y es un clásico bogotano. Pide el chocolate con queso y el tamal. Suena raro pero confía en el proceso, es delicioso.
+
+:::
+
+### Mis lugares de confianza
+
+::: {.panel-tabset}
+
+## Ajiaco
+
+- **La Puerta Falsa**: El clásico de clásicos
+- **Casa Vieja**: Si quieres algo más fancy
+- **Doña Elvira**: Estilo casero, como en la casa de la abuela
+
+## Carne y más
+
+- **La bifería**: Más que un restaurante, es una experiencia, y la comida está buenísima.
+- **El Corral**: Las mejores hamburguesas de Colombia, punto
+- **Leo Cocina y Cava**: Si quieres impresionar a alguien
+
+## Vegetariano/Vegano
+
+- **Quinua y Amaranto**: Comida vegetariana colombiana (sí, existe)
+- **Salvo Patria**: Opciones veganas que no saben a cartón
+- **Masa**: Ideal para brunch de domingo
+
+:::
+
+## Hablando como bogotano
+
+Los "cachacos" (así nos dicen a los bogotanos) tenemos nuestro vocabulario:
+
+1. **"¡Qué pena!"** - No es que tengamos pena, es solo nuestra forma educada de decir "disculpa" o "perdón". Lo decimos por todo
+2. **"Sumercé"** - Versión antigua y formal de "usted". Todavía la escuchas en algunos barrios tradicionales
+3. **"Parce"** - Amigo, hermano, compadre. Úsalo libremente
+4. **"Un tinto"** - IMPORTANTE: esto es un café pequeño, NO vino tinto
+5. **"¿Entonces qué?"** - La forma bogotana de decir "¿qué más?" o "¿cómo estás?"
+
+::: {.callout-warning}
+
+## Confusión garantizada
+
+Si pides "un tinto" esperando vino, te van a traer un café. Si quieres vino, di "vino tinto" con todas las letras. Ya quedaste advertido.
+
+:::
+
+### Comparación con Lima
+
+| Expresión | En Bogotá | En Lima |
+|-----------|-----------|---------|
+| Amigo | Parce | Pata, causa |
+| Café | Tinto | Café |
+| Genial | Bacano, chévere | Bacán, chévere |
+| Niño | Pelao, chino | Chamo, pata |
+
+: Comparación de expresiones {#tbl-expresiones-bogota}
+
+## El clima (es complicado)
+
+::: {layout="[[1,1]]"}
+
+### La situación
+
+El clima en Bogotá es... interesante:
+
+- **Temperatura**: Entre 8 y 19°C. Fresco, pero no frío frío
+- **Lluvia**: Puede llover cuando le da la gana. No confíes en el pronóstico
+- **Sol**: Fuerte como él solo. El cielo está más cerca aquí
+- **Temporadas lluviosas**: Abril-mayo y octubre-noviembre (pero igual puede llover cualquier día)
+
+### Qué traer
+
+**Lo básico:**
+
+- Chaqueta que no se moje (o vas a sufrir)
+- Ropa en capas. En serio, en capas
+- Un paraguas pequeño (siempre)
+- Zapatos cómodos (la ciudad es para caminarla)
+- Bloqueador solar (sí, aunque esté nublado)
+- Crema hidratante (el aire te deja la piel seca)
+
+:::
+
+::: {.callout-caution}
+
+## Sobre el clima...
+
+En Bogotá puedes vivir las cuatro estaciones en un día. Puede amanecer soleado, llover a mediodía, hacer frío en la tarde y despejar en la noche. Siempre, SIEMPRE lleva chaqueta y paraguas. No importa cómo esté el clima cuando sales.
+
+:::
+
+## Tips para moverte como local
+
+### Transporte
+
+- **TransMilenio**: El sistema de buses rápidos. Funciona, pero en hora pico es un sardina fest
+- **SITP**: Los buses azules. Más tranquilos que el TM
+- **Uber/Cabify/DiDi**: Todos funcionan bien y son seguros. Úsalos sin miedo
+- **Bicicleta**: La ciudad tiene ciclorrutas. Los domingos hay Ciclovía (calles cerradas solo para bicis y patines)
+
+### Seguridad (sin paranoia)
+
+::: {.callout-important}
+## Lo real
+
+Bogotá es relativamente segura, pero tampoco te duermas:
+
+1. No andes con joyas caras ni saques el celular en cualquier lado
+2. Usa apps de transporte, no taxis de la calle
+3. En lugares llenos, cuida tu mochila y billetera
+4. La Candelaria de noche es mejor evitarla si vas solo
+5. Básicamente: usa el sentido común y vas a estar bien
+   
+:::
+
+### Cuándo venir
+
+Los mejores meses:
+
+- **Diciembre-febrero**: Menos lluvia, hay festividades y buen ambiente
+- **Junio-agosto**: También seco y agradable
+- **Mejor evitar**: Abril-mayo si no te gusta la lluvia (aunque igual puede llover en cualquier mes)
+
+## Enlaces útiles
+
+Para planear tu visita a Bogotá:
+
+- [Bogotá Turismo - Sitio oficial](https://bogota.travel/)
+- [IDT - Instituto Distrital de Turismo](https://idt.gov.co/)
+- [TransMilenio - Sistema de transporte](https://www.transmilenio.gov.co/)
+- [Museo del Oro](https://www.banrepcultural.org/bogota/museo-del-oro)
+
+## Para cerrar
+
+Bogotá no es una ciudad perfecta, pero tiene alma. Tiene ritmo propio, gente buena gente y una vibra que no encuentras en otro lado. Dale una oportunidad y te va a sorprender.
+
+Si tienes preguntas o quieres más recomendaciones, escríbeme. Siempre feliz de ayudar a que la gente se enamore de esta ciudad tanto como yo.
+
