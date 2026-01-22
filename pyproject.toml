@@ -1,0 +1,57 @@
+[project]
+name = "diario-viaje-kelly-colombia"
+version = "0.1.0"
+description = "Diario de viaje de Kelly: Colombia - Un proyecto educativo de Quarto"
+readme = "README.md"
+requires-python = ">= 3.11"
+
+dependencies = [
+    "pandas>=2.2.3",
+]
+
+[dependency-groups]
+dev = ["pre-commit>=4.2.0", "ruff>=0.7.4,<0.15"]
+
+[tool.ruff]
+line-length = 88
+fix = true
+target-version = "py311"
+
+[tool.ruff.lint]
+# docs: https://docs.astral.sh/ruff/rules/
+select = [
+    "F",   # Pyflakes
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "I",   # isort
+    "D",   # flake8-docstrings
+    "UP",  # pyupgrade
+    "SIM", # flake8-simplify
+]
+
+ignore = [
+    "W191",   # tab indentation
+    "E111",   # indentation
+    "E114",   # indentation
+    "E117",   # over indented
+    "D206",   # indent with spaces
+    "D300",   # triple single quotes
+    "E501",   # line length regulated by formatter
+    "D105",   # missing docstring in magic method
+    "D100",   # missing docstring in public module
+    "D104",   # missing docstring in public package
+    "SIM110", # Use all instead of `for` loop
+    "TRY003", # Avoid specifying long messages outside the exception class
+    "D205",   # 1 blank line required between summary line and description
+    "D203",
+    "D213",
+]
+
+[tool.ruff.format]
+docstring-code-format = true
+docstring-code-line-length = 88
+
+[tool.codespell]
+builtin = "clear,rare,informal,usage,code,names"
+ignore-words-list = "adn,master,uint,wrod,sme,hist,claus,humber,thead,ro"
+skip = "./.*,codespell_lib/data/*,codespell_lib/tests/*"

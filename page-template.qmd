@@ -1,0 +1,124 @@
+---
+title: "Título de tu página"
+abstract: |
+  Escribe aquí un resumen breve de tu página. Este texto aparecerá al inicio de la página y ayuda a los lectores a entender de qué trata el contenido.
+authors-ipa:
+  - "Tu Nombre"
+contributors:
+  - "Otros colaboradores"
+keywords: ["palabra1", "palabra2", "Colombia", "tutorial"]
+license:
+  text: "CC BY-SA"
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+---
+
+## Introducción
+
+Escribe aquí tu introducción. Explica de qué trata esta página y qué encontrará el lector.
+
+::: {.callout-note}
+## Nota importante
+
+Puedes usar callouts para resaltar información importante. Hay varios tipos: note, tip, warning, important, y caution.
+:::
+
+## Sección principal
+
+### Subsección
+
+Escribe tu contenido aquí. Puedes usar:
+
+- Listas con bullets
+- Para organizar información
+- De forma clara
+
+O listas numeradas:
+
+1. Primer punto
+2. Segundo punto
+3. Tercer punto
+
+### Usando tablas
+
+Las tablas son útiles para comparar información:
+
+| Columna 1 | Columna 2 | Columna 3 |
+|-----------|-----------|-----------|
+| Dato 1    | Dato 2    | Dato 3    |
+| Dato 4    | Dato 5    | Dato 6    |
+
+: Descripción de la tabla {#tbl-ejemplo}
+
+## Organizando con tabs
+
+::: {.panel-tabset}
+
+## Tab 1
+
+Contenido del primer tab. Usa tabs cuando tengas información relacionada que quieras organizar de forma compacta.
+
+## Tab 2
+
+Contenido del segundo tab.
+
+## Tab 3
+
+Contenido del tercer tab.
+
+:::
+
+## Usando diferentes callouts
+
+::: {.callout-tip}
+## Consejo útil
+
+Los tips son perfectos para dar consejos o trucos.
+:::
+
+::: {.callout-warning}
+## Advertencia
+
+Las advertencias llaman la atención sobre algo importante que el lector debe saber.
+:::
+
+::: {.callout-important}
+Usa "important" para información crítica.
+:::
+
+::: {.callout-caution collapse="true"}
+## Precaución (expandible)
+
+Este callout está colapsado por defecto. El lector puede hacer clic para expandirlo.
+:::
+
+## Layouts en columnas
+
+::: {layout="[[1,1]]"}
+
+### Columna izquierda
+
+Contenido de la primera columna.
+
+### Columna derecha
+
+Contenido de la segunda columna.
+
+:::
+
+## Enlaces e imágenes
+
+Puedes agregar [enlaces externos](https://www.ejemplo.com) o enlaces a otras páginas del sitio.
+
+Para agregar una imagen:
+
+```markdown
+![Descripción de la imagen](ruta/a/imagen.jpg)
+```
+
+## Conclusión
+
+Resume los puntos principales y cierra tu página de forma efectiva.
+
+---
+
+*Última actualización: [Fecha]*

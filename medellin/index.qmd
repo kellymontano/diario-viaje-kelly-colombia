@@ -1,0 +1,394 @@
+---
+title: "Medellín: La ciudad de la eterna primavera"
+abstract: |
+  Guía completa para visitar Medellín, Colombia. Descubre la transformación urbana, el metro cable, la cultura paisa, la comida y las mejores zonas para visitar.
+authors-ipa:
+  - "Equipo IPA Colombia"
+contributors:
+  - "Kelly Montano"
+keywords: ["Medellín", "Colombia", "Antioquia", "paisa", "how-to guide"]
+license:
+  text: "CC BY-SA"
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+---
+
+## Introducción a Medellín
+
+Medellín es la segunda ciudad más grande de Colombia y la capital del departamento de Antioquia. Con más de 2.5 millones de habitantes en el área metropolitana, es conocida como "La Ciudad de la Eterna Primavera" por su clima ideal durante todo el año.
+
+::: {.callout-note}
+## La transformación de Medellín
+
+Medellín es famosa por su increíble transformación urbana y social. De ser una de las ciudades más peligrosas del mundo en los 90, se ha convertido en un modelo de innovación social y desarrollo urbano. En 2013 fue nombrada "La ciudad más innovadora del mundo" por el Urban Land Institute.
+:::
+
+## Datos básicos
+
+| Categoría | Información |
+|-----------|-------------|
+| **Población** | ~2.5 millones (área metropolitana) |
+| **Altitud** | 1,495 metros sobre el nivel del mar |
+| **Clima** | Templado (18-28°C todo el año) |
+| **Apodo** | La ciudad de la eterna primavera |
+| **Gentilicio** | Paisa (antioqueño) |
+| **Aeropuerto** | José María Córdova (45 min del centro) |
+
+: Datos básicos de Medellín {#tbl-datos-medellin}
+
+## Lugares imperdibles
+
+### El Metro y Metrocable
+
+::: {.callout-tip}
+## Experiencia única
+
+El sistema de transporte de Medellín es el ÚNICO metro en Colombia y es motivo de orgullo para los paisas. El Metrocable (teleférico integrado al metro) es una experiencia imperdible que te lleva a las comunas con vistas espectaculares.
+:::
+
+**Líneas de Metrocable recomendadas:**
+
+1. **Línea K (Santo Domingo)**: La más popular
+    - Vista panorámica de la ciudad
+    - Acceso a Parque Arví
+    - Conexión con teleférico turístico
+
+2. **Línea L (Arví)**: La más larga
+    - 4.6 km de recorrido
+    - Llega al Parque Arví (bosque de niebla)
+    - Perfecto para eco-turismo
+
+### Comuna 13
+
+La Comuna 13 es uno de los mejores ejemplos de transformación social de Medellín:
+
+- **Escaleras eléctricas**: Únicas en el mundo en un barrio popular
+- **Arte urbano**: Murales y grafitis impresionantes
+- **Tours guiados**: Conoce la historia de resiliencia
+- **Música**: Rap, reggaeton y cultura hip-hop
+- **Gastronomía**: Prueba las paletas de colores
+
+::: {.callout-important}
+## Consejo para visitar la Comuna 13
+
+Siempre ve con un tour guiado oficial. Los guías locales conocen la historia, la cultura y garantizan tu seguridad. Además, tu dinero apoya a la comunidad. No vayas solo.
+:::
+
+### El Poblado
+
+El barrio más turístico y moderno de Medellín:
+
+::: {.panel-tabset}
+
+## Parque Lleras
+
+- Centro de la vida nocturna
+- Muchos restaurantes y bares
+- Ambiente internacional
+- Puede ser caro pero vale la pena
+
+## Manila
+
+- Gastronomía de alto nivel
+- Cafés modernos
+- Boutiques y tiendas
+- Más tranquilo que Parque Lleras
+
+## Provenza
+
+- Zona de moda para comer
+- Bares en azoteas (rooftops)
+- Instagram-friendly
+- Mezcla de lo moderno con lo tradicional
+
+:::
+
+### Museo de Antioquia y Plaza Botero
+
+- Museo de arte más importante de la ciudad
+- Plaza Botero: 23 esculturas monumentales de Fernando Botero
+- Gratis los domingos
+- En pleno centro de Medellín
+
+## Experiencias únicas
+
+### Parque Arví
+
+Parque ecológico en las montañas:
+
+1. Llega en Metrocable (experiencia en sí misma)
+2. Senderismo en bosque de niebla
+3. Mercado campesino los fines de semana
+4. Ciclomontañismo
+5. Área de camping
+
+### Guatapé y El Peñón
+
+Excursión de un día (2 horas desde Medellín):
+
+- **La Piedra del Peñol**: Roca gigante con 740 escalones
+- **Vista**: 360° de embalses y paisaje
+- **Guatapé pueblo**: Colorido, zócalos pintados a mano
+- **Actividades**: Deportes acuáticos, lancha
+
+::: {.callout-tip}
+## Planifica bien el día
+
+Sal temprano de Medellín (7-8 AM) para evitar tráfico y turistas. Sube primero a la Piedra del Peñol (antes de que haga mucho calor) y luego disfruta de Guatapé al mediodía.
+:::
+
+## Comida paisa
+
+La gastronomía antioqueña es contundente y deliciosa:
+
+| Plato | Descripción | Nivel de hambre necesario |
+|-------|-------------|---------------------------|
+| **Bandeja paisa** | Frijoles, arroz, carne, chicharrón, huevo, aguacate, arepa | MUY alto (¡es enorme!) |
+| **Arepas paisas** | Arepas de maíz blanco (más delgadas que venezolanas) | Medio |
+| **Mazamorra con panela** | Postre de maíz con panela | Medio |
+| **Mondongo** | Sopa de callos | Alto |
+| **Chorizo antioqueño** | Chorizo típico de la región | Medio |
+
+: Comida típica paisa {#tbl-comida-medellin}
+
+### La bandeja paisa
+
+::: {.callout-warning}
+## Advertencia gastronómica
+
+La bandeja paisa NO es para principiantes. Es un plato ENORME que incluye: frijoles, arroz, carne molida, chicharrón, chorizo, huevo frito, plátano maduro, aguacate y arepa. Viene en un plato del tamaño de una rueda de bicicleta (exagero, pero no tanto). Ve con hambre. Mucha hambre.
+:::
+
+### Mis recomendaciones de restaurantes
+
+#### Comida típica
+
+1. **Mondongos**: Especialidad en mondongo y sancocho
+2. **Hacienda**: Bandeja paisa en ambiente campestre
+3. **El Rancherito**: Comida paisa auténtica y económica
+
+#### Gastronomía moderna
+
+- **Carmen**: Alta cocina colombiana
+- **Oci.Mde**: Experiencia gastronómica única
+- **El Cielo**: Cocina sensorial (muy famoso)
+
+## Cultura paisa: Palabras y expresiones
+
+Los paisas tienen un acento y vocabulario muy distintivos:
+
+### Expresiones básicas
+
+- **"Parcero/Parce"** - Amigo (se usa MUCHO)
+- **"¿Quiubo?"** - ¿Qué hubo? = ¿Cómo estás?
+- **"Qué pena con usted"** - Disculpe
+- **"Hagale"** - Adelante, hágalo
+- **"Ave María pues"** - Expresión de sorpresa
+
+### Palabras únicas
+
+| Palabra paisa | Significado | Ejemplo |
+|---------------|-------------|---------|
+| "Chimba" | Genial, excelente | "¡Qué chimba de ciudad!" |
+| "Gonorrea" | Persona mala (fuerte) | No uses esta |
+| "Mijo/Mija" | Mi hijo/hija (cariñoso) | "Mijo, ¿quiubo?" |
+| "Berraco" | Difícil o increíble | "Ese parcero es berraco" |
+| "Sisas" | Sí | "¿Vamos? - ¡Sisas!" |
+
+: Vocabulario paisa esencial {#tbl-palabras-paisa}
+
+::: {.callout-note}
+## El acento paisa
+
+Los paisas tienen un acento cantadito muy característico. Usan mucho "pues" al final de las frases: "Sí pues", "Bueno pues". También son muy amables y cálidos en su trato.
+:::
+
+## Clima y qué llevar
+
+::: {layout="[[1,1]]"}
+
+### La eterna primavera
+
+Medellín tiene el mejor clima de Colombia:
+
+- **Temperatura**: 18-28°C todo el año
+- **Mañanas**: Frescas (18-20°C)
+- **Tardes**: Cálidas (25-28°C)
+- **Noches**: Agradables (20-22°C)
+- **Lluvia**: Principalmente en abril-mayo y octubre-noviembre
+
+### Qué empacar
+
+**Lista de empaque:**
+
+- Ropa de verano
+- Una chaqueta ligera para las noches
+- Paraguas pequeño
+- Zapatos cómodos para caminar
+- Protector solar
+- Gafas de sol
+- Ropa para salir (El Poblado)
+
+:::
+
+## Transporte
+
+### El orgullo paisa: El Metro
+
+::: {.callout-tip}
+## Reglas del Metro
+
+Los paisas están MUY orgullosos de su metro y lo cuidan mucho:
+
+1. No comas ni bebas dentro del metro
+2. Cede el asiento a personas mayores y mujeres embarazadas
+3. No tires basura
+4. Deja salir antes de entrar
+5. Respeta las filas
+
+¡Violar estas reglas es un sacrilegio en Medellín!
+:::
+
+**Sistema de transporte:**
+
+- **Metro**: 2 líneas principales (A y B)
+- **Metrocable**: 6 líneas de teleférico
+- **Metroplus**: Sistema de buses rápidos
+- **Tranvía**: Conecta centro con oriente
+- **Tarifa**: Integrada, un solo pago para todo el sistema
+
+### Otras opciones
+
+::: {.panel-tabset}
+
+## Apps de transporte
+
+- **Uber**: Muy usado
+- **Didi**: Popular y económico
+- **Beat**: Otra opción confiable
+- **Cabify**: También disponible
+
+## Taxis
+
+- Amarillos: Seguros y regulados
+- Usar el taxímetro
+- Más económicos que apps
+
+## Bicicletas públicas
+
+- **EnCicla**: Sistema público gratuito
+- Muchas estaciones en El Poblado
+- Ciclovías los domingos
+
+:::
+
+## Vida nocturna
+
+Medellín tiene una vida nocturna vibrante:
+
+### Por zona
+
+1. **Parque Lleras**: Turística, cara, internacional
+2. **Provenza**: Rooftops, más exclusivo
+3. **Laureles**: Más local, económico
+4. **Envigado**: Alternativo, universitario
+
+### Tipos de música
+
+- Reggaeton y urbano (muy popular)
+- Salsa (sí, también en Medellín)
+- Electrónica
+- Crossover y rock
+
+::: {.callout-important}
+## Seguridad nocturna
+
+- Usa apps de transporte, no camines tarde de noche
+- No aceptes bebidas de desconocidos
+- Vigila tu bebida siempre
+- Ve en grupo si es posible
+- Evita mostrar objetos de valor
+:::
+
+## Consejos prácticos
+
+### Seguridad general
+
+Medellín es mucho más segura que antes, pero como toda ciudad grande:
+
+- Zonas seguras: El Poblado, Laureles, Envigado
+- Evita: Centro de noche, zonas alejadas solo
+- Sentido común: No ostentes, cuida tus pertenencias
+- Aplicaciones: Usa Uber/Didi en lugar de caminar de noche
+
+### Mejor época para visitar
+
+::: {layout="[[1,1]]"}
+
+#### Eventos especiales
+
+- **Feria de las Flores** (Agosto): ¡EL evento del año!
+- **Alumbrados navideños** (Diciembre-enero): Espectaculares
+- **Festival de Poesía** (Julio): Si te gusta la literatura
+- **Festival de Tango** (Junio): Homenaje a Carlos Gardel
+
+#### Clima recomendado
+
+Cualquier época es buena por el clima, pero mejor evitar:
+
+- Abril-mayo: Época de lluvias
+- Octubre-noviembre: También llueve bastante
+
+:::
+
+## Excursiones cercanas
+
+Desde Medellín puedes visitar:
+
+| Destino | Distancia | Atractivo principal | Tiempo recomendado |
+|---------|-----------|---------------------|-------------------|
+| **Guatapé** | 2 horas | El Peñón, pueblo colorido | Día completo |
+| **Santa Fe de Antioquia** | 1.5 horas | Pueblo colonial, calor | Día completo |
+| **Jardín** | 3 horas | Pueblo pintoresco, teleférico | 2 días |
+| **Río Claro** | 3 horas | Reserva natural, río cristalino | 2 días |
+
+: Excursiones desde Medellín {#tbl-excursiones}
+
+## Enlaces útiles
+
+Para planear tu visita a Medellín:
+
+- [Medellín Travel - Oficial](https://www.medellin.travel/)
+- [Metro de Medellín](https://www.metrodemedellin.gov.co/)
+- [Eventos en Medellín](https://www.medellin.gov.co/)
+- [Guía de Parque Arví](https://parquearvi.co/)
+
+## Conclusión
+
+Medellín es una ciudad que te sorprenderá por su transformación, su gente cálida y su energía positiva. Es perfecta para pasar varios días explorando tanto la ciudad como los alrededores.
+
+::: {.callout-note}
+## Para participantes del taller
+
+Esta es tu página para personalizar. Ideas de qué agregar:
+
+- **Fotos**: Si conoces Medellín, agrega tus fotos favoritas
+- **Historias personales**: Comparte tus experiencias
+- **Recomendaciones**: Agrega tus lugares favoritos
+- **Consejos**: Tips que hayas aprendido
+- **Comparaciones**: ¿Cómo se compara con tu ciudad?
+
+Usa todos los elementos de Quarto que quieras:
+
+- Callouts de diferentes tipos
+- Tabs para organizar información
+- Tablas para comparaciones
+- Layouts de columnas
+- Enlaces e imágenes
+- Citas si te sientes poético
+
+¡Experimenta y diviértete!
+:::
+
+---
+
+*¡Medellín te espera con los brazos abiertos, parce!*

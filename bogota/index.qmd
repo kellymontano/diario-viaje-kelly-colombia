@@ -1,0 +1,228 @@
+---
+title: "Las recomendaciones de David para Bogotá"
+abstract: |
+  Recomendaciones de David Torres para visitar Bogotá, la capital de Colombia. Esta guía incluye lugares turísticos, comida típica, expresiones locales y consejos sobre el clima.
+authors-ipa:
+  - "David Torres"
+contributors:
+  - "Kelly Montano"
+keywords: ["Bogotá", "Colombia", "viajes", "turismo", "how-to guide"]
+license:
+  text: "CC BY-SA"
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+---
+
+## Introducción a Bogotá
+
+Bogotá es la capital de Colombia y una de las ciudades más grandes de América del Sur, con más de 8 millones de habitantes. Ubicada a 2,640 metros sobre el nivel del mar, es una ciudad de contrastes donde se mezcla lo moderno con lo colonial.
+
+::: {.callout-note}
+## Dato importante
+
+Debido a su altitud, es posible que sientas el "soroche" o mal de altura al llegar. Tómate las cosas con calma los primeros días y mantente bien hidratado.
+:::
+
+## Lugares que visitar
+
+### Centro histórico: La Candelaria
+
+La Candelaria es el corazón colonial de Bogotá. Sus calles empedradas y casas coloridas te transportarán al pasado.
+
+**Lugares imperdibles:**
+
+1. **Plaza de Bolívar**
+    - Centro político y cultural de Colombia
+    - Rodeada de edificios importantes: Catedral, Palacio de Justicia, Capitolio
+    - Ideal para observar a la gente y alimentar palomas
+
+2. **Museo del Oro**
+    - Una de las colecciones de oro prehispánico más importantes del mundo
+    - Más de 34,000 piezas de oro
+    - ¡No te pierdas la sala de la ofrenda!
+
+3. **Cerro de Monserrate**
+    - Vista panorámica espectacular de la ciudad
+    - Se puede subir en funicular, teleférico o caminando (si estás en forma)
+    - Hay una iglesia en la cima y varios restaurantes
+
+::: {.callout-tip}
+## Consejo de David
+
+Visita Monserrate al atardecer para ver la ciudad iluminándose. Es mágico. Pero abrígate bien porque hace frío en la cima.
+:::
+
+### Zona Norte: Usaquén
+
+Usaquén es un barrio encantador en el norte de Bogotá, perfecto para pasear los fines de semana.
+
+- **Mercado de pulgas**: Los domingos hay un mercado de artesanías y antigüedades
+- **Restaurantes y cafés**: Gran variedad de opciones gastronómicas
+- **Arquitectura colonial**: Calles bonitas para caminar y tomar fotos
+
+### Zona Rosa y Parque 93
+
+Esta es la zona más moderna y cosmopolita de Bogotá:
+
+- Muchos restaurantes de alta cocina
+- Vida nocturna animada
+- Tiendas y centros comerciales
+- Ambiente seguro y turístico
+
+## Comida que debes probar
+
+La gastronomía bogotana es deliciosa y variada. Aquí están mis recomendaciones principales:
+
+| Plato | Descripción | Dónde probarlo |
+|-------|-------------|----------------|
+| **Ajiaco** | Sopa típica de Bogotá con pollo, papa y mazorca | La Puerta Falsa, Casa Vieja |
+| **Tamal bogotano** | Masa de maíz rellena de carnes, arroz y verduras | La Puerta Falsa |
+| **Changua** | Sopa de leche con huevo (para desayuno) | Cualquier tienda local |
+| **Obleas** | Galletas finas rellenas de arequipe | Vendedores callejeros |
+| **Chocolate con queso** | Chocolate caliente con queso fresco adentro | La Puerta Falsa |
+
+: Comida típica de Bogotá {#tbl-comida-bogota}
+
+::: {.callout-important}
+## Restaurante imperdible
+
+**La Puerta Falsa** es el restaurante más antiguo de Bogotá (desde 1816). Está en La Candelaria y allí debes probar el chocolate con queso y el tamal. ¡Es una experiencia única!
+:::
+
+### Mis restaurantes favoritos
+
+::: {.panel-tabset}
+
+## Para ajiaco
+
+- **La Puerta Falsa**: Tradicional y auténtico
+- **Casa Vieja**: Más elegante, buena presentación
+- **Doña Elvira**: Versión casera, ambiente familiar
+
+## Para carne
+
+- **Andrés Carne de Res**: Experiencia completa (comida, música, decoración loca)
+- **El Corral**: Cadena colombiana de hamburguesas (¡muy buenas!)
+- **Leo Cocina y Cava**: Alta cocina con productos locales
+
+## Para vegetarianos
+
+- **Quinua y Amaranto**: Cocina vegetariana colombiana
+- **Salvo Patria**: Opciones vegetarianas y veganas
+- **Masa**: Excelente para brunch
+
+:::
+
+## Palabras y frases que debes conocer
+
+Los bogotanos (también llamados "cachacos") tienen expresiones particulares:
+
+1. **"¡Qué pena!"** - No significa que alguien tiene pena, es como decir "disculpa" o "perdón"
+2. **"Sumercé"** - Forma antigua de decir "usted", todavía se usa en Bogotá
+3. **"Parce"** - Amigo, compadre
+4. **"Una tinto"** - Café negro pequeño (no es vino tinto)
+5. **"¿Entonces qué?"** - ¿Qué tal? ¿Cómo estás?
+
+::: {.callout-warning}
+## ¡Cuidado con "tinto"!
+
+En Bogotá, cuando pides "un tinto", te darán un café negro pequeño, ¡NO vino! Si quieres vino tinto, pide "vino tinto" específicamente.
+:::
+
+### Comparación con Lima
+
+| Expresión | En Bogotá | En Lima |
+|-----------|-----------|---------|
+| Amigo | Parce | Pata, causa |
+| Café | Tinto | Café |
+| Genial | Bacano, chévere | Bacán, chévere |
+| Niño | Pelao, chino | Chamo, pata |
+
+: Comparación de expresiones {#tbl-expresiones-bogota}
+
+## Clima y qué llevar
+
+::: {layout="[[1,1]]"}
+
+### Sobre el clima
+
+Bogotá tiene un clima frío de montaña con las siguientes características:
+
+- **Temperatura**: 8-19°C durante el día
+- **Lluvia**: Puede llover en cualquier momento
+- **Sol**: Muy fuerte por la altitud
+- **Temporada de lluvias**: Abril-mayo y octubre-noviembre
+
+### Qué empacar
+
+**Esenciales:**
+
+- Chaqueta impermeable
+- Ropa en capas (hace frío en la mañana, más cálido al mediodía)
+- Paraguas pequeño
+- Zapatos cómodos para caminar
+- Protector solar
+- Crema hidratante (el aire es seco)
+
+:::
+
+::: {.callout-caution}
+## Recomendación importante sobre el clima
+
+El clima de Bogotá es impredecible. Puedes tener las cuatro estaciones en un solo día. Siempre lleva una chaqueta y un paraguas, sin importar cómo esté el clima en la mañana.
+:::
+
+## Consejos prácticos
+
+### Transporte
+
+- **TransMilenio**: Sistema de bus rápido (BRT), eficiente pero muy lleno en horas pico
+- **SITP**: Buses locales integrados
+- **Uber/Cabify/DiDi**: Muy usados y seguros
+- **Bicicleta**: Bogotá tiene muchas ciclorrutas, especialmente la Ciclovía los domingos
+
+### Seguridad
+
+::: {.callout-important}
+## Tips de seguridad
+
+1. No uses joyas llamativas ni saques el celular en la calle
+2. Usa apps de transporte en lugar de taxis de la calle
+3. Ten cuidado con tus pertenencias en lugares concurridos
+4. Evita caminar solo en La Candelaria de noche
+5. Usa el sentido común y confía en tu instinto
+:::
+
+### Mejor época para visitar
+
+Los mejores meses para visitar Bogotá son:
+
+- **Diciembre-febrero**: Clima más seco, festividades
+- **Junio-agosto**: También relativamente seco
+- **Evitar**: Abril-mayo (mucha lluvia)
+
+## Enlaces útiles
+
+Para planear tu visita a Bogotá:
+
+- [Bogotá Turismo - Sitio oficial](https://bogota.travel/)
+- [IDT - Instituto Distrital de Turismo](https://idt.gov.co/)
+- [TransMilenio - Sistema de transporte](https://www.transmilenio.gov.co/)
+- [Museo del Oro](https://www.banrepcultural.org/bogota/museo-del-oro)
+
+## Conclusión
+
+Bogotá es una ciudad fascinante con mucho que ofrecer. Espero que estas recomendaciones te ayuden a disfrutar al máximo tu visita. ¡No dudes en contactarme si tienes preguntas!
+
+::: {.callout-note}
+## Nota para participantes del taller
+
+Esta página sirve como **ejemplo** de cómo estructurar tu contenido. Siéntete libre de:
+
+- Cambiar el orden de las secciones
+- Agregar o quitar información
+- Usar diferentes estilos de callouts
+- Incluir imágenes (si las tienes)
+- Experimentar con tabs, columnas y otros elementos de Quarto
+
+¡La idea es que practiques y te diviertas!
+:::

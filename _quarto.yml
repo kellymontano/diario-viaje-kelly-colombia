@@ -1,0 +1,79 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "*.md"
+    - "!page-template.qmd"
+    - "!CLAUDE.md"
+
+website:
+  title: "Diario de viaje de Kelly: Colombia"
+  bread-crumbs: true
+  back-to-top-navigation: true
+  page-footer:
+    background: light
+  search:
+    show-item-context: true
+    location: navbar
+    type: textbox
+    limit: 20
+  page-navigation: true
+  navbar:
+    title: "Diario de viaje de Kelly: Colombia"
+    background: white
+    collapse: true
+    collapse-below: lg
+    toggle-position: left
+    tools-collapse: true
+    pinned: false
+    border: false
+    right:
+      - text: "Inicio"
+        href: ./index.qmd
+      - text: "Ciudades"
+        menu:
+          - text: "Bogotá"
+            href: ./bogota/index.qmd
+          - text: "Cali"
+            href: ./cali/index.qmd
+          - text: "Medellín"
+            href: ./medellin/index.qmd
+  sidebar:
+    style: floating
+    collapse-level: 1
+    align: left
+    contents:
+      - text: "Sobre Kelly y Lima"
+        href: ./index.qmd
+      - section: "Bogotá"
+        contents:
+          - text: "Recomendaciones de Bogotá"
+            href: ./bogota/index.qmd
+      - section: "Cali"
+        contents:
+          - text: "Recomendaciones de Cali"
+            href: ./cali/index.qmd
+      - section: "Medellín"
+        contents:
+          - text: "Recomendaciones de Medellín"
+            href: ./medellin/index.qmd
+
+format:
+  html:
+    toc: true
+    theme:
+      light: [cosmo]
+    code-copy: true
+    code-overflow: wrap
+    toc-title: "En esta página"
+    grid:
+      sidebar-width: 250px
+      body-width: 900px
+      margin-width: 300px
+
+language:
+  search-text-placeholder: Buscar en el sitio
+
+execute:
+  freeze: true
